@@ -1,0 +1,4 @@
+{
+  "provider": "python",
+  "startCommand": "python terabox_daily.py"
+}
