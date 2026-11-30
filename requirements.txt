@@ -1,4 +1,2 @@
-from TeraboxDL import TeraboxDL
-
 requests
 terabox-downloader
