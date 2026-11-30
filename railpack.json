@@ -1,7 +1,0 @@
-
-{
-  "provider": "python",
-  "deploy": {
-    "startCommand": "python terabox_daily.py"
-  }
-}
